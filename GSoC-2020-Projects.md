@@ -8,14 +8,14 @@ Effective Quadratures is an open-source library for uncertainty quantification, 
 * Polynomial regression trees
 * Bayesian modeling workflow
 * New quadrature routines (sampling strategies)
-
+* Speed-up and parallelization 
 ***
 ## Polynomial regression trees
 One of the key limitations of global polynomial approximations is their inability to extrapolate well-beyond a training region. One remedy to address this numerical issue is via splitting the input domain through a series of univariate partitions and then constructing polynomial approximations within each of the resulting subdomains. This requires an overarching regression tree that can make decisions on the splitting variables, the splitting points and general topology of the tree itself. 
 
 Within Effective Quadratures, split points can be encoded by varying the lower and upper bounds for each univariate parameter, i.e.,
 `horsepower = Parameter(distribution='uniform', lower=150., upper=200, order=2)`.
-Once, the parameters ranges are modified, computation of the polynomial approximation (say via least squares) requires identifying the input and output data pairs that lie within the partitioned region, that will then be passed to the Poly class for polynomial construction. Mean squared error values can then be calculated and passed back to the parent tree. The `order` of the polynomial can also be adjusted in this manner depending on the availability of data within each partition.  
+Once, the parameters ranges are modified, computation of the polynomial approximation (say via least squares) requires identifying the input and output data pairs that lie within the partitioned region, that will then be passed to the `Poly` class for polynomial construction. Mean squared error values can then be calculated and passed back to the parent tree. The `order` of the polynomial can also be adjusted in this manner depending on the availability of data within each partition.  
 
 ### Possible mentors
 * Pranay Seshadri

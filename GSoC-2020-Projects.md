@@ -17,10 +17,14 @@ One of the key limitations of global polynomial approximations is the ability to
 * Pranay Seshadri
 ***
 ## Bayesian modeling workflow
+Incorporate Bayesian strategies...
+### Possible mentors
 * Chun Yui Wong
 * Pranay Seshadri
 ***
 ## New quadrature routines (sampling strategies)
+Objectives would be generation of integration weights over hypercubes.
+### Possible mentors
 * Chun Yui Wong
 * Pranay Seshadri
 ***

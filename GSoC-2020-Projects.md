@@ -29,7 +29,12 @@ Incorporate Bayesian strategies...
 * Pranay Seshadri
 ***
 ## New quadrature routines (sampling strategies)
-Objectives would be generation of integration weights over hypercubes.
+Delivering accurate quadrature rules---for numerical integration---remains one of the key tenets of Effective Quadratures. While there has been much research, particularly into high-dimensional numerical integration, no universal repository of such quadrature rules exists. In this project, the first universal repository of such quadrature rules will be developed.
+
+Deliverables will be the development of a quadrature class that can return points and weights using the syntax:
+
+`p, w = Quadrature(dimensions=10, orders=[3,2,1,2,3,1], basis=mybasis)`
+
 ### Possible mentors
 * Chun Yui Wong
 * Pranay Seshadri

@@ -11,8 +11,16 @@ Effective Quadratures is an open-source library for uncertainty quantification, 
 
 ***
 ## Polynomial regression trees
+One of the key limitations of global polynomial approximations is the ability to extrapolate well-beyond a training region. 
+### Possible mentors
+* Ashley Scillitoe
+* Pranay Seshadri
 ***
 ## Bayesian modeling workflow
+* Chun Yui Wong
+* Pranay Seshadri
 ***
 ## New quadrature routines (sampling strategies)
+* Chun Yui Wong
+* Pranay Seshadri
 ***

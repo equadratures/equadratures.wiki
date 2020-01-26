@@ -12,7 +12,7 @@ Effective Quadratures is an open-source library for uncertainty quantification, 
 ***
 ## Polynomial regression trees
 One of the key limitations of global polynomial approximations is their inability to extrapolate well-beyond a training region, see image below.
-![Polynomial fit](/Users/matrix/Desktop/test.png)
+![Polynomial fit](https://raw.githubusercontent.com/psesh/psesh.github.io/master/pictures/test.png)
 
 One remedy to address this numerical issue is via splitting the input domain through a series of univariate partitions and then constructing polynomial approximations within each of the resulting subdomains. This requires an overarching regression tree that can make decisions on the splitting variables, the splitting points and general topology of the tree itself. 
 

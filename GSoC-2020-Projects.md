@@ -20,6 +20,8 @@ Within Effective Quadratures, split points can be encoded by varying the lower a
 `horsepower = Parameter(distribution='uniform', lower=150., upper=200, order=2)`.
 Once, the parameters ranges are modified, computation of the polynomial approximation (say via least squares) requires identifying the input and output data pairs that lie within the partitioned region, that will then be passed to the `Poly` class for polynomial construction. Mean squared error values can then be calculated and passed back to the parent tree. The `order` of the polynomial can also be adjusted in this manner depending on the availability of data within each partition.  
 
+The main delve
+
 ### Possible mentors
 * Pranay Seshadri
 * Ashley Scillitoe
@@ -35,7 +37,6 @@ Incorporate Bayesian strategies...
 Delivering accurate quadrature rules---for numerical integration---remains one of the key tenets of Effective Quadratures. While there has been much research, particularly into high-dimensional numerical integration, no universal repository of such quadrature rules exists. In this project, the first universal repository of such quadrature rules will be developed.
 
 Deliverables will be the development of a quadrature class that can return points and weights using the syntax:
-
 `p, w = Quadrature(dimensions=10, orders=[3,2,1,2,3,1], basis=mybasis)`
 
 ### Possible mentors

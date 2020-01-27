@@ -37,13 +37,13 @@ Widely adopted quadrature rules in 2D and above include tensor grids and sparse 
 ### Main deliverables:
 - Compare existing sparse grid numerical strategies with least squares in terms of the degree of exactness---integration accuracy (in a polynomial sense)---and the number of quadrature points they require.
 - Create a repository of quadrature rules for a variety of (i) polynomial orders; (ii) polynomial basis and (iii) problem dimension. These rules should be in an appropriate file format that can be easily called. 
-- Create a `quadrature.py` class that takes in inputs of orders, basis and dimension, and reads into the file created in (2) to output points and weights.
+- Create a `quadrature.py` class that takes in inputs of orders, basis and dimension, and reads into the file created above to output points and weights.
 
 ### Project mentors
 * Pranay Seshadri
 * Chun Yui Wong
 ***
-## Polynomial regression trees
+## Pipelining structures and task-centric speed-up
 
 ### Main deliverables:
 

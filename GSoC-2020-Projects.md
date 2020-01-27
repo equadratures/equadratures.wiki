@@ -43,3 +43,10 @@ Widely adopted quadrature rules in 2D and above include tensor grids and sparse 
 * Pranay Seshadri
 * Chun Yui Wong
 ***
+## Polynomial regression trees
+
+### Main deliverables:
+
+### Project mentors
+* Ashley Scillitoe
+* Pranay Seshadri

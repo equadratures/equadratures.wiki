@@ -6,9 +6,8 @@ Effective Quadratures is an open-source library for uncertainty quantification, 
 
 # Projects proposed
 * Polynomial regression trees
-* Bayesian modeling workflow
 * New quadrature routines (sampling strategies)
-* Speed-up and parallelization 
+* Pipelining structures and task-centric speed-up
 ***
 ## Polynomial regression trees
 One of the key limitations of global polynomial approximations is their inability to extrapolate well-beyond a training region, see image below.
@@ -20,18 +19,12 @@ Within Effective Quadratures, split points can be encoded by varying the lower a
 `horsepower = Parameter(distribution='uniform', lower=150., upper=200, order=2)`.
 Once, the parameters ranges are modified, computation of the polynomial approximation (say via least squares) requires identifying the input and output data pairs that lie within the partitioned region, that will then be passed to the `Poly` class for polynomial construction. Mean squared error values can then be calculated and passed back to the parent tree. The `order` of the polynomial can also be adjusted in this manner depending on the availability of data within each partition.  
 
-The main delve
+The main deliverable for this project will be the addition of a Tree parent class polytree.py that creates instances of the `Parameter` and `Poly` classes. The student should feel free to also explore the `Statistics` class; input parameter sensitivities can be used to infer decisions on splitting variables. Appropriate error messages should also be used where necessary. In addition to `polytree.py`, the student will be responsible for a `test_polytree.py` file that tests the code on both univariate and multivariate data-sets. 
 
-### Possible mentors
+### Project mentors
 * Pranay Seshadri
 * Ashley Scillitoe
-
-***
-## Bayesian modeling workflow
-Incorporate Bayesian strategies...
-### Possible mentors
 * Chun Yui Wong
-* Pranay Seshadri
 ***
 ## New quadrature routines (sampling strategies)
 Delivering accurate quadrature rules---for numerical integration---remains one of the key tenets of Effective Quadratures. While there has been much research, particularly into high-dimensional numerical integration, no universal repository of such quadrature rules exists. In this project, the first universal repository of such quadrature rules will be developed.

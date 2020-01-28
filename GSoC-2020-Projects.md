@@ -45,7 +45,7 @@ Widely adopted quadrature rules in 2D and above include tensor grids and sparse 
 ***
 ## Pipelining structures and task-centric speed-up
 
-Effective Quadratures is seeing increasing applications in academia, and in industries such as the aeronautical industry. To make the code more accessible for non-expert users it is desirable to streamline common tasks such as Uncertainty Quantification (UQ), sensitivity analysis, dimension reduction and optimisation. One way to do this is through the use of pipelines, where a sequence of operations (such as function calls) can be packaged into a “pipeline”.
+Effective Quadratures is seeing increasing applications in academia, and in industries such as the aeronautical industry. To make the code more accessible for non-expert users it is desirable to streamline common tasks such as uncertainty quantification (UQ), sensitivity analysis, dimension reduction and optimisation. One way to do this is through the use of pipelines, where a sequence of operations (such as function calls) can be packaged into a “pipeline”.
 
 For example, for a UQ task where we wish to compute the mean and variance of an output ([see this tutorial](https://effective-quadratures.github.io/_documentation/tutorial_4.html)), we might do:
 

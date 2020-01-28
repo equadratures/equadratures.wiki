@@ -69,3 +69,4 @@ One interesting application could be _multi-fidelity modelling_, which involves 
 ### Project mentors
 * Ashley Scillitoe
 * Pranay Seshadri
+* James Gross

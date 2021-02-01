@@ -11,3 +11,9 @@ _Our projects will be added here in the coming days!_
 * Project 3
 ***
 ## Project 1
+
+***
+## Project 2
+
+***
+## Project 3

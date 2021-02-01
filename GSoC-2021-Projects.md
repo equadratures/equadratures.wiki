@@ -5,6 +5,7 @@
 ***
 
 # Projects proposed
+_Our projects will be added here in the coming days!_
 * Project 1
 * Project 2
 * Project 3

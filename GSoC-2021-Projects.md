@@ -49,7 +49,13 @@ This brings us to the main deliverables of this project:
 * [Chun Yui Wong](https://ncywong.github.io/)
 
 ***
-## Performance optimisation
+## Regularisation of polynomials
+
+One of the central tenets of classical machine learning is the *bias-variance tradeoff*, which implies that an accurate model must 
+
+
+Recent studies have shown that many machine learning algorithms, from linear regression to deep neural networks,  
+Recently, the *double descent* phenomenon has seen considerable attention within the machine learning community. 
 
 By their very nature polynomials are rather parsimonious compared to, for example, deep learning methods. This means rewriting the entire **equadratures** code in a more performance orientated programming language would yield minimal benefits. Additionally, the code is actually quite fast already since much of the *heavy lifting* involves linear algebra operations for which we can take advantage of `numpy`. However, there are certain sections of the code, such as iterative procedures and sampling methods, which could be sped up significantly if they were rewritten in a compiled language (e.g. using [cython](https://cython.org/) or [f2py](https://numpy.org/doc/stable/f2py/)). A good example is the elastic net regularised regression solver (ref [here](https://www.jstatsoft.org/article/view/v033i01)) we've recently implemented in equadratures. Our pure python/numpy version works well, however optimising its performance would allow for larger supervised ML datasets to be tackled.
 

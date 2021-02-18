@@ -40,7 +40,7 @@ This brings us to the main deliverables of this project:
 ![Quadrature rules](https://discourse.equadratures.org/uploads/default/original/1X/13556d1dfc691a21b35101c60335a995b9e79fe7.png)
 
 ### Main deliverables:
-- Validation of existing Gauss-Radau and Gauss-Lobatto quadrature rules (in `parameter.py` and their use in `poly.py`), under different distributions, and a tutorial on them (see Figure above). For multivariate problems understanding the degree of exactness offered when combining them through sparse and tensor product grids.
+- Validation of existing Gauss-Radau and Gauss-Lobatto quadrature rules (in `parameter.py` and their use in `poly.py`), under different distributions, and a tutorial on them. For multivariate problems understanding the degree of exactness offered when combining them through sparse and tensor product grids.
 - Development of Gauss-Turan quadrature rules (with second derivatives), its testing (creating a test function `test_numerical_integration.py`) and a tutorial on it.
 - Addressing _the limitation_ in the Golub-Welsch algorithm for Gaussian quadrature (see [this](https://discourse.equadratures.org/t/quadratures-parameter-and-poly/58/2)). Note that this deliverable will require a good background in numerical linear algebra and optimisation.
 

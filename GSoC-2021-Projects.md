@@ -4,6 +4,7 @@
 ***
 
 # Projects proposed
+
 * Enhancing the user experience
 * The universal quadrature repository
 * Performance optimisation
@@ -51,18 +52,25 @@ This brings us to the main deliverables of this project:
 ***
 ## Regularisation of polynomials
 
-One of the central tenets of classical machine learning is the *bias-variance tradeoff*, which implies that an accurate model must 
+One of the central tenets of classical machine learning is the *bias-variance tradeoff*, which implies that an accurate model must balance under-fitting and over-fitting. In other words, it must be rich enough to express underlying structure in the training data, but simple enough to avoid over-fitting to spurious patterns in the data. However, in modern machine learning practice, very complex models (such as deep neural networks) are trained to exactly fit the training data. Such models are technically *over-fit*, yet in practice, they often obtain high accuracy on test data. This apparent contradiction is caused by *double descent* [1], a striking phenomenon whereby increasing the model complexity (or decreasing the amount of training data!) beyond a certain point can result in the test error decreasing once again.
 
+UNDER VS OVERFITTED 
+FIG HERE
 
-Recent studies have shown that many machine learning algorithms, from linear regression to deep neural networks,  
-Recently, the *double descent* phenomenon has seen considerable attention within the machine learning community. 
+Recently, this phenomenon has seen increasing attention in the machine learning community, since it has important implications for how we build models which can generalise to test data effectively. It is desirable to avoid the double descent behavior, and have test error decrease monotonically with increased model complexity and/or increased amounts of training data, since this allows us to more confidently design accurate models. One way to achieve this is by adding regularisation, which if *optimally* tuned can mitigate double descent in many learning algorithms, from neural networks to linear regression [2]. **equadratures** has a elastic-net regularisation option, where <img src="https://render.githubusercontent.com/render/math?math=l_1"> and <img src="https://render.githubusercontent.com/render/math?math=l_2"> penalty terms are added to the loss function:
 
-By their very nature polynomials are rather parsimonious compared to, for example, deep learning methods. This means rewriting the entire **equadratures** code in a more performance orientated programming language would yield minimal benefits. Additionally, the code is actually quite fast already since much of the *heavy lifting* involves linear algebra operations for which we can take advantage of `numpy`. However, there are certain sections of the code, such as iterative procedures and sampling methods, which could be sped up significantly if they were rewritten in a compiled language (e.g. using [cython](https://cython.org/) or [f2py](https://numpy.org/doc/stable/f2py/)). A good example is the elastic net regularised regression solver (ref [here](https://www.jstatsoft.org/article/view/v033i01)) we've recently implemented in equadratures. Our pure python/numpy version works well, however optimising its performance would allow for larger supervised ML datasets to be tackled.
+elastic net equation 
+
+The strength of the regularisation is controlled by the <img src="https://render.githubusercontent.com/render/math?math=\lambda"> parameter, with ordinary least-squares regression recovered when <img src="https://render.githubusercontent.com/render/math?math=\lambda=0">. In order to mitigate double descent, and to obtain a well-behaved model, the *optimal* <img src="https://render.githubusercontent.com/render/math?math=\lambda"> value must be found for any given dataset and polynomial. In **equadratures** we do this by solving the elastic-net via coordinate descent [3], which gives us the full regularisation path (i.e. the solutions for the full range of <img src="https://render.githubusercontent.com/render/math?math=\lambda"> values), so that the optimal <img src="https://render.githubusercontent.com/render/math?math=\lambda"> value can be chosen. 
+
+FIG OF REGULARISATION PATH
+
+The elastic-net sovler in **equadratures** has worked well on the problems it has been tested on, but it's still a work in progress. It is an iterative solver, but is currently written in pure Python/NumPy, meaning its slower than it could be. This project will first involve properly testing and understanding the solver in **equadratures**, with a key focus being to ascertain the benefits of using regularisation within the code. The second major part of the project will be to explore how the solver can be optimised with regard to speed. This may involve simply reworking sections of the solver, but is more likey to involve rewriting the solver in a compiled language (e.g. using [cython](https://cython.org/) or [f2py](https://numpy.org/doc/stable/f2py/). Optimising the solver's performance would allow users to tackle larger real-world machine learning datasets.
 
 ### Main deliverables:
-* Profile common **equadratures** tasks using [cProfile](https://docs.python.org/3/library/profile.html) or another profiling library in order to identify bottlenecks in the code. Decide on initial targets for performance optimisation.
-* Rewrite targeted functions in a compiled language. We are flexible on the choice of C/C++ or Fortran based tools (e.g. cython or f2py) here, and it may come down to the student's previous experience.
-* Benchmark the optimised functions to understand performance improvements for problems of different size and complexity.
+* Validate and benchmark the elastic-net solver within the `develop` branch of **equadratures**. Properly understanding the effect of this regularisation on orthogonal polynomials, and how it behaves in the context of the double descent phenomenon, will be an important contribution. 
+* Profile the solver using [cProfile](https://docs.python.org/3/library/profile.html) or another profiling library, in order to help formulate an optimisation strategy. 
+* Optimise the solver to be able to quickly obtain regularisation paths on large datasets. This is likely to involve rewriting the solver in a compiled language. We are flexible on the choice of C/C++ or Fortran based tools (e.g. cython or f2py) here, and it may come down to the student's previous experience.
 
 ### Project mentors
 * [Ashley Scillitoe](https://ascillitoe.com)

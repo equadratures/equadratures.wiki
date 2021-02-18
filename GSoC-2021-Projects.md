@@ -34,13 +34,15 @@ This project would involve enhancing this capability, which would include expand
 ***
 ## The universal quadrature repository
 Delivering accurate quadrature rules---for numerical integration---remains one of the key tenets of **equadratures**. While there has been much research, particularly into high-dimensional numerical integration, no universal repository of such quadrature rules exists. In this project, we wish to lay the foundations for such a universal repository of numerical integration rules. The scope of this project will be limited to integration over a hypercube, e.g., line in 1D; square in 2D; cube in 3D, you get the idea. 
+
 ![Quadrature rules](https://discourse.equadratures.org/uploads/default/original/1X/13556d1dfc691a21b35101c60335a995b9e79fe7.png)
+
 This brings us to the main deliverables of this project:	
 
 ### Main deliverables:
-- Validation of existing Gauss-Radau and Gauss-Lobatto quadrature rules, and a tutorial on them.
-- Development of Gauss-Turan quadrature rules and a tutorial on it.
-- Addressing the limitation in the Golub-Welsch algorithm for Gaussian quadrature (see [this](https://discourse.equadratures.org/t/quadratures-parameter-and-poly/58/2)).
+- Validation of existing Gauss-Radau and Gauss-Lobatto quadrature rules, under different distributions, and a tutorial on them.
+- Development of Gauss-Turan quadrature rules, its testing and a tutorial on it.
+- Addressing the limitation in the Golub-Welsch algorithm for Gaussian quadrature (see [this](https://discourse.equadratures.org/t/quadratures-parameter-and-poly/58/2)). 
 
 ### Project mentors
 * [Pranay Seshadri](https://www.psesh.com/)

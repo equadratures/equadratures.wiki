@@ -1,7 +1,6 @@
 # equadratures
 
-**equadratures** is an open-source library for _uncertainty quantification_, _machine learning_, _optimisation_, _numerical integration_ and _dimension reduction_–--all using orthogonal polynomials. It is particularly useful for models / problems where output quantities of interest are smooth and continuous; to this extent it has found widespread applications in computational engineering models (finite elements, computational fluid dynamics, etc). It is built on the latest research within these areas and has both deterministic and randomized algorithms. **equadratures** is actively being developed by researchers at the University of Cambridge, Imperial College London, Stanford University, The University of Utah, The Alan Turing Institute and the University of Cagliari.
-
+**equadratures** is an open-source library for _uncertainty quantification_, _machine learning_, _optimisation_, _numerical integration_ and _dimension reduction_–--all using orthogonal polynomials. It is particularly useful for models / problems where output quantities of interest are smooth and continuous; to this extent it has found widespread applications in computational engineering models (finite elements, computational fluid dynamics, etc). 
 ***
 
 # Projects proposed
@@ -12,12 +11,17 @@
 ***
 ## Enhancing the user experience
 
-**equadratures** is seeing increasing applications in academia, and in a number of industries including the aeronautical industry. As part of an ongoing effort to make the code more approachable to a wider audience, this project will involve enhancing the user experience in numerous ways. Visualising various equadratures objects, and their underlying data, is a crucial task in many equadratures use cases. To reduce the amount of boilerplate code required for visualisations we have started developing [in-built plotting methods](https://discourse.equadratures.org/t/in-built-plotting-methods/103/3). This project would involve enhancing this capability, which would include expanding the range of plotting methods and improving user customisation. Updating our [tutorials](https://equadratures.org/_documentation/tutorials.html) to show off this new user-friendly capability would also be an important part of the project. Depending on the students interests, there is also the possibility of constructing an interactive set of tutorials using [streamlit](https://www.streamlit.io/), which we would embed within our [equadratures.org](https://equadratures.org/) site.
+**equadratures** is seeing increasing applications across academia and industry. As part of an ongoing effort to make the code more approachable to a wider audience, this project will involve enhancing the user experience in three ways. Visualising various equadratures objects, and their underlying data, is a crucial task in many equadratures use cases. To reduce the amount of boilerplate code required for visualisations we have started developing [in-built plotting methods](https://discourse.equadratures.org/t/in-built-plotting-methods/103/3), a few examples are shown below. 
+
+![Orthogonal polynomials](https://discourse.equadratures.org/uploads/default/original/1X/1f35c6e8adadf2de405636f138dbda5811594144.png)
+![Polynomial fit](https://discourse.equadratures.org/uploads/default/original/1X/a23d6a3a4057fef2a422623ce18774ad9d75e9ea.png)
+
+This project would involve enhancing this capability, which would include expanding the range of plotting methods and improving user customisation. Updating our [tutorials](https://equadratures.org/_documentation/tutorials.html) to show off this new user-friendly capability would also be an important part of the project. Depending on the students interests, there is also the possibility of constructing an interactive set of tutorials using [streamlit](https://www.streamlit.io/), which we would embed within our [equadratures.org](https://equadratures.org/) site.
 
 
 ### Main deliverables
-* Development of visualisation methods/functions for the main **equadratures** classes, including `Parameter`, `Basis`, `Poly`, `Subspaces` and `PolyTree`.
-* Integration of the new visualisation capability into the existing tutorials, and development of new tutorials where necessary.
+* Development of visualisation methods/functions for the main **equadratures** classes, including `Parameter`, `Basis`, `Poly`, `Subspaces` and `PolyTree`. 
+* Integration of the new visualisation capability into the existing tutorials, and development of new tutorials where necessary. Additionally, for tutorials that cover some of the underlying mathematics, it would be useful to have a slides plugin.
 
 ### Stretch goals
 * Development of an interactive streamlit app which will allow users to explore key functionality and use cases of **equadratures**.  
@@ -25,6 +29,7 @@
 ### Project mentors
 * [Ashley Scillitoe](https://ascillitoe.com)
 * [Bryn Ubald](https://www.linkedin.com/in/bryn-noel-ubald)
+* [Pranay Seshadri] (https://www.psesh.com)
 
 ***
 ## The universal quadrature repository

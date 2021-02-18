@@ -29,7 +29,7 @@ This project would involve enhancing this capability, which would include expand
 ### Project mentors
 * [Ashley Scillitoe](https://ascillitoe.com)
 * [Bryn Ubald](https://www.linkedin.com/in/bryn-noel-ubald)
-* [Pranay Seshadri] (https://www.psesh.com)
+* [Pranay Seshadri](https://www.psesh.com)
 
 ***
 ## The universal quadrature repository

@@ -41,8 +41,8 @@ This brings us to the main deliverables of this project:
 
 ### Main deliverables:
 - Validation of existing Gauss-Radau and Gauss-Lobatto quadrature rules, under different distributions, and a tutorial on them.
-- Development of Gauss-Turan quadrature rules, its testing and a tutorial on it.
-- Addressing the limitation in the Golub-Welsch algorithm for Gaussian quadrature (see [this](https://discourse.equadratures.org/t/quadratures-parameter-and-poly/58/2)). 
+- Development of Gauss-Turan quadrature rules, its testing (creating a test function `test_numerical_integration.py`)  and a tutorial on it.
+- Addressing the limitation in the Golub-Welsch algorithm for Gaussian quadrature (see [this](https://discourse.equadratures.org/t/quadratures-parameter-and-poly/58/2)). Note that this deliverable will require a good background in numerical linear algebra and optimisation.
 
 ### Project mentors
 * [Pranay Seshadri](https://www.psesh.com/)

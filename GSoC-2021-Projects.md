@@ -3,6 +3,13 @@
 **equadratures** is an open-source library for _uncertainty quantification_, _optimisation_, _numerical integration_ and _dimension reduction_–--all using orthogonal polynomials. It is particularly useful for models / problems where output quantities of interest are smooth and continuous; to this extent it has found widespread applications in computational engineering models (finite elements, computational fluid dynamics, etc). 
 ***
 
+# Getting Started
+We advise new contributors to first have a look through some of the **equadratures** [tutorials](https://equadratures.org/_documentation/tutorials.html) in order to familiarise themselves with the code and some common use cases. More advanced applications can also be found in the Blog and Publications categories on our [discourse](https://discourse.equadratures.org/).
+
+If you are interested in applying to GSoC with **equadratures**, please do get in touch on the [GSoC 2021 discourse post](https://discourse.equadratures.org/t/google-summer-of-code-2021-projects/108/9), where we'll be happy to discuss project ideas further and give tips on possible beginner friendly PR's to tackle.
+
+***
+
 # Projects proposed
 
 * Enhancing the user experience

@@ -54,16 +54,21 @@ This brings us to the main deliverables of this project:
 
 One of the central tenets of classical machine learning is the *bias-variance tradeoff*, which implies that an accurate model must balance under-fitting and over-fitting. In other words, it must be rich enough to express underlying structure in the training data, but simple enough to avoid over-fitting to spurious patterns in the data. However, in modern machine learning practice, very complex models (such as deep neural networks) are trained to exactly fit the training data. Such models are technically *over-fit*, yet in practice, they often obtain high accuracy on test data. This apparent contradiction is caused by *double descent* [1], a striking phenomenon whereby increasing the model complexity (or decreasing the amount of training data!) beyond a certain point can result in the test error decreasing once again.
 
-UNDER VS OVERFITTED 
-FIG HERE
+<p align="center">
+<img src="https://i.ibb.co/j8mtCLp/double-descent.png" width="45%">
+</p>
 
-Recently, this phenomenon has seen increasing attention in the machine learning community, since it has important implications for how we build models which can generalise to test data effectively. It is desirable to avoid the double descent behavior, and have test error decrease monotonically with increased model complexity and/or increased amounts of training data, since this allows us to more confidently design accurate models. One way to achieve this is by adding regularisation, which if *optimally* tuned can mitigate double descent in many learning algorithms, from neural networks to linear regression [2]. **equadratures** has a elastic-net regularisation option, where <img src="https://render.githubusercontent.com/render/math?math=l_1"> and <img src="https://render.githubusercontent.com/render/math?math=l_2"> penalty terms are added to the loss function:
+Recently, this phenomenon has seen increasing attention in the machine learning community, since it has important implications for how we build models which can generalise to test data effectively. It is desirable to avoid the double descent behavior, and have test error decrease monotonically with increased model complexity and/or increased amounts of training data. One way to achieve this is by adding regularisation, which if *optimally* tuned can mitigate double descent in many learning algorithms, from neural networks to linear regression [2]. **equadratures** has a elastic-net regularisation option, where <img src="https://render.githubusercontent.com/render/math?math=l_1"> and <img src="https://render.githubusercontent.com/render/math?math=l_2"> penalty terms are added to the loss function:
 
-<img src="https://i.ibb.co/DVP81mk/elastic-net.png" width="30%">
+<p align="center">
+<img src="https://i.ibb.co/DVP81mk/elastic-net.png" width="25%">
+</p>
 
-The strength of the regularisation is controlled by the <img src="https://render.githubusercontent.com/render/math?math=\lambda"> parameter, with ordinary least-squares regression recovered when <img src="https://render.githubusercontent.com/render/math?math=\lambda=0">. In order to mitigate double descent, and to obtain a well-behaved model, the *optimal* <img src="https://render.githubusercontent.com/render/math?math=\lambda"> value must be found for any given dataset and polynomial. In **equadratures** we do this by solving the elastic-net via coordinate descent [3], which gives us the full regularisation path (i.e. the solutions for the full range of <img src="https://render.githubusercontent.com/render/math?math=\lambda"> values, see below!), so that the optimal <img src="https://render.githubusercontent.com/render/math?math=\lambda"> value can be chosen. 
+The strength of the regularisation is controlled by the <img src="https://render.githubusercontent.com/render/math?math=\lambda"> parameter. We need to be able to find the *optimal* <img src="https://render.githubusercontent.com/render/math?math=\lambda"> value for a given dataset and polynomial. In **equadratures** we do this by solving the elastic-net via coordinate descent [3], which gives us the full regularisation path (i.e. the solutions for the full range of <img src="https://render.githubusercontent.com/render/math?math=\lambda"> values, see below!), so that the optimal <img src="https://render.githubusercontent.com/render/math?math=\lambda"> value can be chosen. 
 
-<img src="https://i.ibb.co/3W3LJt0/regularisation-path.png" width="45%">
+<p align="center">
+<img src="https://i.ibb.co/JnmBWBs/regularisation-path.png" width="40%">
+</p>
 
 The elastic-net sovler in **equadratures** has worked well on the problems it has been tested on, but it's still a work in progress. It is an iterative solver, but is currently written in pure Python/NumPy, meaning its slower than it could be. This project will first involve properly testing and understanding the solver in **equadratures**, with a key focus being to ascertain the benefits of using regularisation within the code. The second major part of the project will be to explore how the solver can be optimised with regard to speed. This may involve simply reworking sections of the solver, but is more likey to involve rewriting the solver in a compiled language (e.g. using [cython](https://cython.org/) or [f2py](https://numpy.org/doc/stable/f2py/). Optimising the solver's performance would allow users to tackle larger real-world machine learning datasets.
 

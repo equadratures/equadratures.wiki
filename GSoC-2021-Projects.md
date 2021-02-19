@@ -87,3 +87,12 @@ The elastic-net sovler in **equadratures** has worked well on the problems it ha
 ### Project mentors
 * [Ashley Scillitoe](https://ascillitoe.com)
 * [Chun Yui Wong](https://ncywong.github.io/)
+
+***
+## References
+[1]: Belkin, M. et al. (2019). Reconciling modern machine-learning practice and the classical bias–variance trade-off. Proceedings of the National Academy of Sciences, 116 (32) 15849-15854; DOI: 10.1073/pnas.1903070116. [Paper](https://www.pnas.org/content/116/32/15849). arXiv:[1812.11118](https://arxiv.org/abs/1812.11118).
+
+[2]: Nakkiran, P. et al. (2020). Optimal Regularization Can Mitigate Double Descent. arXiv:[2003.01897](https://arxiv.org/abs/2003.01897).
+
+[3]: Friedman, J. et al. (2010). Regularization Paths for Generalized Linear Models via Coordinate Descent. Journal of Statistical Software, 33(1); DOI: 10.18637/jss.v033.i01. [Paper](https://www.jstatsoft.org/article/view/v033i01).
+
